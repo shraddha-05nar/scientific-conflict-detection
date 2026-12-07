@@ -1,0 +1,21 @@
+{
+  "pair_id": "shraddha-pair1",
+  "domain": "psychology",
+  "paper_a": {
+    "title": "Power Posing: Brief Nonverbal Displays Affect Neuroendocrine Levels and Risk Tolerance",
+    "authors": "Dana R. Carney, Amy J. C. Cuddy, Andy J. Yap",
+    "year": 2010,
+    "doi_or_url": "https://doi.org/10.1177/0956797610383437"
+  },
+  "paper_b": {
+    "title": "Assessing the Robustness of Power Posing: No Effect on Hormones and Risk Tolerance in a Large Sample of Men and Women",
+    "authors": "Eva Ranehill, Anna Dreber, Magnus Johannesson, Susanne Leiberg, Sunhae Sul, Roberto A. Weber",
+    "year": 2015,
+    "doi_or_url": "https://doi.org/10.1177/0956797614553946"
+  },
+  "conflicting_claim": "Compared with low-power poses, high-power poses increase testosterone and financial risk tolerance and reduce cortisol.",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Results, p. 1365, and Figures 3–4, p. 1366: in 42 participants, testosterone increased (p < .05), cortisol decreased (p < .02), and 86.36% of high-power posers versus 60% of low-power posers chose the risky gamble (p < .05).",
+  "evidence_b": "Results and Discussion, p. 654, and Figure 1, p. 655: in 200 participants, differences in risk taking (p = .215), testosterone (p = .162), and cortisol (p = .272) were not statistically significant.",
+  "explanation": "The later, larger conceptual replication used an experimenter blinded to condition and failed to confirm the hormonal and risk-taking effects. Both studies found increased subjective feelings of power, so the disagreement is limited to physiological and behavioral outcomes. Differences in posing duration and instructions mean the replication is not an exact repeat."
+}

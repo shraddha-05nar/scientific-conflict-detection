@@ -1,0 +1,21 @@
+{
+  "pair_id": "shraddha-pair3",
+  "domain": "computer science — multi-agent LLMs",
+  "paper_a": {
+    "title": "Improving Factuality and Reasoning in Language Models through Multiagent Debate",
+    "authors": "Yilun Du, Shuang Li, Antonio Torralba, Joshua B. Tenenbaum, Igor Mordatch",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2305.14325"
+  },
+  "paper_b": {
+    "title": "Debate or Vote: Which Yields Better Decisions in Multi-Agent Large Language Models?",
+    "authors": "Hyeong Kyu Choi, Xiaojin Zhu, Sharon Li",
+    "year": 2025,
+    "doi_or_url": "https://arxiv.org/abs/2508.17536"
+  },
+  "conflicting_claim": "Inter-agent debate improves reasoning accuracy beyond aggregating independent LLM answers by majority voting.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Section 3, Table 1, p. 6: three-agent, two-round debate achieves 81.8% arithmetic accuracy and 85.0% grade-school math accuracy, compared with 69.0% and 81.0% for multi-agent majority voting.",
+  "evidence_b": "Section 3, Table 1, p. 4: for Qwen2.5-7B-Instruct, majority voting achieves 99.0% arithmetic and 94.0% GSM8K accuracy, compared with 76.0% and 88.67% for two-round decentralized debate. Majority voting also achieves the highest average accuracy among the listed methods for both evaluated model families.",
+  "explanation": "The earlier study reports a benefit from agent interaction beyond majority voting, but the later study finds that independent voting explains most gains and often outperforms debate. Different models, debate configurations and evaluation settings limit direct numerical comparisons between studies. The disagreement concerns the incremental value of debate, not whether multiple agents can ever improve reasoning."
+}

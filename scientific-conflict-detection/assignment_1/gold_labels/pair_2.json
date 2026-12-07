@@ -1,0 +1,21 @@
+{
+  "pair_id": "shraddha-pair2",
+  "domain": "computer science — LLM self-refinement",
+  "paper_a": {
+    "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+    "authors": "Aman Madaan, Niket Tandon, Prakhar Gupta, Skyler Hallinan, Luyu Gao, Sarah Wiegreffe, Uri Alon, Nouha Dziri, Shrimai Prabhumoye, Yiming Yang, Shashank Gupta, Bodhisattwa Prasad Majumder, Katherine Hermann, Sean Welleck, Amir Yazdanbakhsh, Peter Clark",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2303.17651"
+  },
+  "paper_b": {
+    "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+    "authors": "Jie Huang, Xinyun Chen, Swaroop Mishra, Huaixiu Steven Zheng, Adams Wei Yu, Xinying Song, Denny Zhou",
+    "year": 2024,
+    "doi_or_url": "https://arxiv.org/abs/2310.01798"
+  },
+  "conflicting_claim": "Iterative self-feedback and refinement independently improve LLM task performance over one-step generation.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Section 3.3, Table 1, p. 5: ChatGPT constrained-generation concept coverage improves from 44.0% to 67.0% with Self-Refine. Math reasoning gains are much smaller (0–0.2 percentage points across the three models).",
+  "evidence_b": "Section 5, Table 8, p. 7 and discussion p. 8: using the original prompts, the authors reproduce a coverage gain from 53.0% to 61.1%; a stronger initial prompt instead achieves 81.8%, dropping to 75.1% after self-correction. Section 3.2, Table 3 also reports declines in intrinsic reasoning self-correction.",
+  "explanation": "The first study attributes improvements to iterative self-feedback, while the second shows that a more explicit initial instruction can outperform refinement on the same constrained-generation task. Thus, some observed gains may reflect information missing from the initial prompt rather than a general capacity to correct errors. This challenges the interpretation of the gains, not every task-specific result of Self-Refine."
+}
