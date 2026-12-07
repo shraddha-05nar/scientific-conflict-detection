@@ -1,0 +1,8 @@
+{
+    "pair_id": "shraddha-pair1",
+    "strategy": "structured",
+    "model": "gemini-3.5-flash-lite",
+    "conflicting_claim": "Paper A claims that power posing causes significant changes in neuroendocrine levels (testosterone and cortisol) and behavioral outcomes like risk tolerance, whereas Paper B finds no significant effect of power posing on hormonal levels or behavioral tasks.",
+    "conflict_type": "replication_failure",
+    "explanation": "Paper A tested 42 participants and concluded that high-power versus low-power poses caused physiological and behavioral changes. Paper B conducted a conceptual replication with a larger sample (N = 200) and a blind experimenter, successfully replicating the effect on self-reported feelings of power but failing to replicate the hormonal and behavioral effects. The conflict arises because Paper B's larger, methodologically refined study failed to support the physiological and behavioral claims presented in Paper A."
+}

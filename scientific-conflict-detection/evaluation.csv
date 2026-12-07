@@ -1,0 +1,8 @@
+
+pair_id,strategy,expected_type,predicted_type,type_correct,claim_correct,explanation_score
+shraddha-pair1,zero_shot,replication_failure,replication_failure,1,1,4
+shraddha-pair1,structured,replication_failure,replication_failure,1,1,5
+shraddha-pair2,zero_shot,methodological_disagreement,contradictory_results,0,1,3
+shraddha-pair2,structured,methodological_disagreement,contradictory_results,0,1,3
+shraddha-pair3,zero_shot,methodological_disagreement,contradictory_results,0,1,4
+shraddha-pair3,structured,methodological_disagreement,contradictory_results,0,1,4

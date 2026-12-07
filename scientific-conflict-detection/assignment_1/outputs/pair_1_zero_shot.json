@@ -1,0 +1,9 @@
+{
+    "pair_id": "shraddha-pair1",
+    "strategy": "zero_shot",
+    "model": "gemini-3.5-flash-lite",
+    "conflicting_claim": "Paper A claims that high-power versus low-power postures cause significant neuroendocrine and behavioral changes, including alterations in hormone levels and risk-taking behavior. Paper B's replication study found a significant effect of power posing on self-reported feelings of power, but no significant effect on hormonal levels or behavioral tasks.",
+    "conflict_type": "replication_failure",
+    "explanation": "Paper A concluded that holding power poses causes both physiological and behavioral changes, such as shifts in testosterone and cortisol levels. Paper B attempted a conceptual replication with a larger sample and failed to find these hormonal or behavioral effects, though self-reported feelings of power were observed. Thus, the papers disagree on whether power posing reliably produces physiological and behavioral consequences.",
+    "scientific_disagreement": "Whether power posing causes significant neuroendocrine and behavioral changes."
+}
